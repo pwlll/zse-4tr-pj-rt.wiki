@@ -15,9 +15,9 @@ Gdy moduł pydoc jest zarejestrowany jako aplikacja w systemie opercyjnym:
 
 Gdy moduł nie jest rozpoznawalny jako aplikacja dostępna w systemie:
 
-python3 -m pydoc -w MojaKlasa
+`python3 -m pydoc -w MojaKlasa`
 
-python3 -m pydoc -w MojModul/MojaKlasa
+`python3 -m pydoc -w MojModul/MojaKlasa`
 
 ## Wynik
 ![Screenshot 2023-12-13 005005](https://github.com/pwlll/zse-4tr-pj-rt/assets/92825761/3e46712a-d04f-4f99-8650-3bfd334447f9)
